@@ -1,4 +1,4 @@
-## Component responsibilities
+## Components responsibilities
 * event-calendar-api - public Rest service allowing to create events and make registrations to those events.
 * Upon registration, attendee details(name, surname, email) is forwarded to address-book downstream service.
 
