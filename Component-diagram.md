@@ -7,4 +7,4 @@
 * attendee(component address-book) - person attending one of the events
 * registration(component event-calendar-api) - holds event id and attendee details id to map event and its audience.
 
-![](https://drive.google.com/uc?export=view&id=1UVrTIu4cqNLa31Sn4E1fx7JuGf-LelLt)
+![component-diagram](https://github.com/stranger08/event-calendar-api/blob/main/docs/component-diagram.png)
